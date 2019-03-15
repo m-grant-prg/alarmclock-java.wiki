@@ -10,14 +10,7 @@ Contents
 
 3 ... Project Structure
 
-4 ... Installation
-
-	A) Just using the built jar file.
-	B) AutoTools.
-	C) Ubuntu.
-	D) Debian and Raspbian.
-	E) Windows msi installer.
-
+4 ... Just Using The JAR
 
 
 -------------------------
@@ -56,14 +49,12 @@ AutoTools will build an end-user application consisting of:-
 	bash script).
 
 
-------------------
-4 ... Installation
-==================
+------------------------
+4 ... Just using the jar
+========================
 
 As a Java application it can run on many operating systems.
 
-A) Using a jar
---------------
 The easiest way to use a jar file is to compile and build within NetBeans. This
 produces the application in the dist subdirectory. The application can then be
 run using:-
@@ -74,72 +65,3 @@ run using:-
 N.B. If you wish to move the application to another location you *must* move the
 relative subdirectory 'lib' with it. i.e. the jar and the lib directory must
 maintain their relative relationship.
-
-B)  AutoTools (configure and make) Installation
------------------------------------------------
-
-a) ... Download either the source or distribution tarball (the .tar.gz file)
-	from:-
-
-https://github.com/m-grant-prg/alarmclock-java/releases
-
-b) ... Extract the tarball preserving the directory structure.
-
-c) ... cd to the directory created.
-
-d) ... If you downloaded the source tarball type 'autoreconf -if'
-
-e) ... Type './configure'
-
-f) ... As root or sudo, type 'make install clean'
-
-(Quote marks are for textual clarity only).
-
-To uninstall the package:
-
-1 ... cd to the directory created in the above install process.
-
-2 ... As root or sudo, type 'make uninstall clean'
-
-C) Ubuntu Installation
-----------------------
-This script is available as an Ubuntu package hosted in a Personal Package
-Archive (PPA). If you add this PPA to your software sources then you can easily
-install, update and remove the package.
-
-To view the details of this PPA please follow the link below:-
-* 	https://code.launchpad.net/~m-grant-prg/+archive/ubuntu/utils
-
-To add this PPA to your system please type the following:-
-* 	sudo apt-get install software-properties-common
-* 	sudo add-apt-repository ppa:m-grant-prg/utils
-*  	sudo apt-get update
-
-To install this script on your system for use please type the following:-
-*  	sudo apt-get update
-*  	sudo apt-get install alarmclock-java
-
-To uninstall this package at any time please type:-
-* 	sudo apt-get remove alarmclock-java
-
-D) Debian and Raspbian Installation
------------------------------------
-Debian and Raspbian packages can be installed from a repository hosted at Bintray:-
-
-To add this repository to your system please type the following:-
-* 	sudo apt-get install software-properties-common apt-transport-https
-* 	sudo add-apt-repository 'deb https://dl.bintray.com/mgrantprg/utils stretch stable'
-*  	wget -qO - https://bintray.com/user/downloadSubjectPublicKey?username=mgrantprg | sudo apt-key add -
-*  	sudo apt-get update
-
-To install this script on your system for use please type the following:-
-*  	sudo apt-get update
-*  	sudo apt-get install alarmclock-java
-
-To uninstall this package at any time please type:-
-* 	sudo apt-get remove alarmclock-java
-
-E) Windows installation
------------------------
-Another associated GitHub repository AlarmClockWindowsDist is available. This
-repository provides the mechanism to produce a Windows msi installer package.
