@@ -1,20 +1,30 @@
 # configure and make Installation
-a) ... Download either the source or distribution tarball (the .tar.gz file)
+1 ... Download either the source or distribution tarball (the .tar.gz file)
 	from:-
 
 https://github.com/m-grant-prg/alarmclock-java/releases
 
-b) ... Extract the tarball preserving the directory structure.
+2 ... Extract the tarball preserving the directory structure.
 
-c) ... cd to the directory created.
+3 ... cd to the directory created.
 
-d) ... If you downloaded the source tarball type 'autoreconf -if'
+4 ... If you downloaded the source tarball type 'autoreconf -if'
 
-e) ... Type './configure --enable-atonly=yes'
+5(a) ... For Debian and closely related distros where support jar files are
+located in /usr/share/java:-
 
-f) ... As root or sudo, type 'make install clean'
+		Type './configure --enable-atonly=yes'
+		Now skip to step (6).
+
+5(b) ... For distros which do not store support jar files in /usr/share/java:-
+
+		Find the '/path/to/jars'
+		Type './configure STDJARLOC=/path/to/jars --enable-atonly=yes'
+
+6 ... As root or sudo, type 'make install clean'
 
 (Quote marks are for textual clarity only).
+
 
 To uninstall the package:
 
