@@ -24,3 +24,8 @@ AutoTools will build an end-user application consisting of:-
 	A manual page for the start-up script.
 	A desktop file for a GUI start-up of the application. (It invokes the
 	bash script).
+
+Blog
+----
+Occasionally useful blogs about my projects and development and packaging environments can be found at:
+https://swbitsnpieces.blogspot.com
